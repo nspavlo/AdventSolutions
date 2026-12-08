@@ -57,7 +57,6 @@
 
 /* Begin PBXFileReference section */
 		1C957FC8A22B45A3B971684A /* Day01_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day01_2026.swift; sourceTree = "<group>"; };
-		9D987883BB424160807210EB /* Day01_2026.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day01_2026.txt; sourceTree = "<group>"; };
 		3D0425732CFEFB0300984AA0 /* Day03_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day03_2024.swift; sourceTree = "<group>"; };
 		3D0425752CFEFB3400984AA0 /* Day03_2024.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day03_2024.txt; sourceTree = "<group>"; };
 		3D176AFF2CF9AEA900A35F8C /* Day01_2024.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day01_2024.txt; sourceTree = "<group>"; };
@@ -74,6 +73,7 @@
 		3D7A623B2B357CC10057ED43 /* Day01_2023.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day01_2023.txt; sourceTree = "<group>"; };
 		3D863ADE2D1C78A000FDA096 /* Day07_2024.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day07_2024.txt; sourceTree = "<group>"; };
 		3D863ADF2D1C78A000FDA096 /* Day07_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day07_2024.swift; sourceTree = "<group>"; };
+		9D987883BB424160807210EB /* Day01_2026.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day01_2026.txt; sourceTree = "<group>"; };
 		B7EC6927293939E8007B9EEE /* AdventSolutions */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = AdventSolutions; sourceTree = BUILT_PRODUCTS_DIR; };
 		B7EC692A293939E8007B9EEE /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		B7EC693429393B45007B9EEE /* Day01_2022.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day01_2022.swift; sourceTree = "<group>"; };
@@ -209,7 +209,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1410;
-				LastUpgradeCheck = 1510;
+				LastUpgradeCheck = 2660;
 				TargetAttributes = {
 					B7EC6926293939E8007B9EEE = {
 						CreatedOnToolsVersion = 14.1;
@@ -295,6 +295,7 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 66R6F272RW;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -317,6 +318,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -358,6 +360,7 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 66R6F272RW;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -373,6 +376,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 			};
@@ -383,7 +387,6 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = 66R6F272RW;
 				ENABLE_HARDENED_RUNTIME = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -395,7 +398,6 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = 66R6F272RW;
 				ENABLE_HARDENED_RUNTIME = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
