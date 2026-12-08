@@ -119,6 +119,13 @@
 			path = 2023;
 			sourceTree = "<group>";
 		};
+		8B954005D3284CA3B5282C28 /* 2026 */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = 2026;
+			sourceTree = "<group>";
+		};
 		B7EC691E293939E8007B9EEE = {
 			isa = PBXGroup;
 			children = (
@@ -138,6 +145,7 @@
 		B7EC6929293939E8007B9EEE /* AdventSolutions */ = {
 			isa = PBXGroup;
 			children = (
+				8B954005D3284CA3B5282C28 /* 2026 */,
 				3D176AFE2CF9AE9E00A35F8C /* 2024 */,
 				B7EC693229393B2D007B9EEE /* 2022 */,
 				3D7A62382B357C7F0057ED43 /* 2023 */,
