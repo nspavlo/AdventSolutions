@@ -6,7 +6,7 @@
 //
 
 let days: [Day] = [
-    Day01_2026(),
+    Day02_2026(),
 ]
 
 for day in days {
