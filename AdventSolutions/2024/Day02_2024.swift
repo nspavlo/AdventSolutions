@@ -1,5 +1,5 @@
 //
-//  Day02.swift
+//  Day02_2024.swift
 //  AdventSolutions
 //
 //  Created by Jans Pavlovs on 22/12/2023.
@@ -7,9 +7,9 @@
 
 import Foundation
 
-struct Day02: Day {
+struct Day02_2024: Day {
     let dayNumber = 2
-    let entries = Input.entriesFromTextFile(named: "Day02")
+    let entries = Input.entriesFromTextFile(named: "Day02_2024")
 
     private let increaseMin = 1
     private let increaseMax = 3

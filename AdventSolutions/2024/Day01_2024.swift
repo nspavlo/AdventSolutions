@@ -1,5 +1,5 @@
 //
-//  Day01.swift
+//  Day01_2024.swift
 //  AdventSolutions
 //
 //  Created by Jans Pavlovs on 22/12/2023.
@@ -7,9 +7,9 @@
 
 import Foundation
 
-struct Day01: Day {
+struct Day01_2024: Day {
     let dayNumber = 1
-    let entries = Input.entriesFromTextFile(named: "Day01")
+    let entries = Input.entriesFromTextFile(named: "Day01_2024")
 
     func part1() -> Int {
         let splits = entries.map { $0.components(separatedBy: "   ") }

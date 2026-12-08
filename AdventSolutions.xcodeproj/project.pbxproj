@@ -7,22 +7,24 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3D0425742CFEFB0300984AA0 /* Day03.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D0425732CFEFB0300984AA0 /* Day03.swift */; };
-		3D0425762CFEFB3400984AA0 /* Day03.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D0425752CFEFB3400984AA0 /* Day03.txt */; };
-		3D176B012CF9AEA900A35F8C /* Day01.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D176B002CF9AEA900A35F8C /* Day01.swift */; };
-		3D176B022CF9AF2400A35F8C /* Day01.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D176AFF2CF9AEA900A35F8C /* Day01.txt */; };
-		3D176B042CFD884000A35F8C /* Day02.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D176B032CFD884000A35F8C /* Day02.swift */; };
-		3D176B062CFD888700A35F8C /* Day02.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D176B052CFD888700A35F8C /* Day02.txt */; };
-		3D1C33A12D109ADA0001DE8D /* Day06.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D1C33A02D109ADA0001DE8D /* Day06.swift */; };
-		3D1C33A22D109ADA0001DE8D /* Day06.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D1C339F2D109ADA0001DE8D /* Day06.txt */; };
-		3D538DB92D00D6AD00BD78A9 /* Day04.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D538DB82D00D6AD00BD78A9 /* Day04.swift */; };
-		3D538DBA2D00D6AD00BD78A9 /* Day04.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D538DB72D00D6AD00BD78A9 /* Day04.txt */; };
-		3D55B0C12D0B1DDA00471DF7 /* Day05.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D55B0C02D0B1DDA00471DF7 /* Day05.swift */; };
-		3D55B0C22D0B1DDA00471DF7 /* Day05.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D55B0BF2D0B1DDA00471DF7 /* Day05.txt */; };
+		070683FCA2884A87A27CFED4 /* Day01_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C957FC8A22B45A3B971684A /* Day01_2026.swift */; };
+		11167C565B0C4F25895E211D /* Day01_2026.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 9D987883BB424160807210EB /* Day01_2026.txt */; };
+		3D0425742CFEFB0300984AA0 /* Day03_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D0425732CFEFB0300984AA0 /* Day03_2024.swift */; };
+		3D0425762CFEFB3400984AA0 /* Day03_2024.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D0425752CFEFB3400984AA0 /* Day03_2024.txt */; };
+		3D176B012CF9AEA900A35F8C /* Day01_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D176B002CF9AEA900A35F8C /* Day01_2024.swift */; };
+		3D176B022CF9AF2400A35F8C /* Day01_2024.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D176AFF2CF9AEA900A35F8C /* Day01_2024.txt */; };
+		3D176B042CFD884000A35F8C /* Day02_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D176B032CFD884000A35F8C /* Day02_2024.swift */; };
+		3D176B062CFD888700A35F8C /* Day02_2024.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D176B052CFD888700A35F8C /* Day02_2024.txt */; };
+		3D1C33A12D109ADA0001DE8D /* Day06_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D1C33A02D109ADA0001DE8D /* Day06_2024.swift */; };
+		3D1C33A22D109ADA0001DE8D /* Day06_2024.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D1C339F2D109ADA0001DE8D /* Day06_2024.txt */; };
+		3D538DB92D00D6AD00BD78A9 /* Day04_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D538DB82D00D6AD00BD78A9 /* Day04_2024.swift */; };
+		3D538DBA2D00D6AD00BD78A9 /* Day04_2024.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D538DB72D00D6AD00BD78A9 /* Day04_2024.txt */; };
+		3D55B0C12D0B1DDA00471DF7 /* Day05_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D55B0C02D0B1DDA00471DF7 /* Day05_2024.swift */; };
+		3D55B0C22D0B1DDA00471DF7 /* Day05_2024.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D55B0BF2D0B1DDA00471DF7 /* Day05_2024.txt */; };
 		3D7A623A2B357CA10057ED43 /* Day01_2023.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D7A62392B357CA10057ED43 /* Day01_2023.swift */; };
 		3D7A623C2B357F230057ED43 /* Day01_2023.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D7A623B2B357CC10057ED43 /* Day01_2023.txt */; };
-		3D863AE02D1C78A000FDA096 /* Day07.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D863ADF2D1C78A000FDA096 /* Day07.swift */; };
-		3D863AE12D1C78A000FDA096 /* Day07.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D863ADE2D1C78A000FDA096 /* Day07.txt */; };
+		3D863AE02D1C78A000FDA096 /* Day07_2024.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D863ADF2D1C78A000FDA096 /* Day07_2024.swift */; };
+		3D863AE12D1C78A000FDA096 /* Day07_2024.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 3D863ADE2D1C78A000FDA096 /* Day07_2024.txt */; };
 		B7EC692B293939E8007B9EEE /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7EC692A293939E8007B9EEE /* main.swift */; };
 		B7EC693529393B45007B9EEE /* Day01_2022.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7EC693429393B45007B9EEE /* Day01_2022.swift */; };
 		B7EC693929393DAF007B9EEE /* Input.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7EC693829393DAF007B9EEE /* Input.swift */; };
@@ -38,37 +40,40 @@
 			dstPath = "";
 			dstSubfolderSpec = 16;
 			files = (
-				3D176B022CF9AF2400A35F8C /* Day01.txt in CopyFiles */,
+				11167C565B0C4F25895E211D /* Day01_2026.txt in CopyFiles */,
+				3D176B022CF9AF2400A35F8C /* Day01_2024.txt in CopyFiles */,
 				3D7A623C2B357F230057ED43 /* Day01_2023.txt in CopyFiles */,
-				3D863AE12D1C78A000FDA096 /* Day07.txt in CopyFiles */,
-				3D538DBA2D00D6AD00BD78A9 /* Day04.txt in CopyFiles */,
-				3D176B062CFD888700A35F8C /* Day02.txt in CopyFiles */,
-				3D55B0C22D0B1DDA00471DF7 /* Day05.txt in CopyFiles */,
+				3D863AE12D1C78A000FDA096 /* Day07_2024.txt in CopyFiles */,
+				3D538DBA2D00D6AD00BD78A9 /* Day04_2024.txt in CopyFiles */,
+				3D176B062CFD888700A35F8C /* Day02_2024.txt in CopyFiles */,
+				3D55B0C22D0B1DDA00471DF7 /* Day05_2024.txt in CopyFiles */,
 				B7EC6947293943BA007B9EEE /* Day01_2022.txt in CopyFiles */,
-				3D1C33A22D109ADA0001DE8D /* Day06.txt in CopyFiles */,
-				3D0425762CFEFB3400984AA0 /* Day03.txt in CopyFiles */,
+				3D1C33A22D109ADA0001DE8D /* Day06_2024.txt in CopyFiles */,
+				3D0425762CFEFB3400984AA0 /* Day03_2024.txt in CopyFiles */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		3D0425732CFEFB0300984AA0 /* Day03.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day03.swift; sourceTree = "<group>"; };
-		3D0425752CFEFB3400984AA0 /* Day03.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day03.txt; sourceTree = "<group>"; };
-		3D176AFF2CF9AEA900A35F8C /* Day01.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day01.txt; sourceTree = "<group>"; };
-		3D176B002CF9AEA900A35F8C /* Day01.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day01.swift; sourceTree = "<group>"; };
-		3D176B032CFD884000A35F8C /* Day02.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day02.swift; sourceTree = "<group>"; };
-		3D176B052CFD888700A35F8C /* Day02.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day02.txt; sourceTree = "<group>"; };
-		3D1C339F2D109ADA0001DE8D /* Day06.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day06.txt; sourceTree = "<group>"; };
-		3D1C33A02D109ADA0001DE8D /* Day06.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day06.swift; sourceTree = "<group>"; };
-		3D538DB72D00D6AD00BD78A9 /* Day04.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day04.txt; sourceTree = "<group>"; };
-		3D538DB82D00D6AD00BD78A9 /* Day04.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day04.swift; sourceTree = "<group>"; };
-		3D55B0BF2D0B1DDA00471DF7 /* Day05.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day05.txt; sourceTree = "<group>"; };
-		3D55B0C02D0B1DDA00471DF7 /* Day05.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day05.swift; sourceTree = "<group>"; };
+		1C957FC8A22B45A3B971684A /* Day01_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day01_2026.swift; sourceTree = "<group>"; };
+		9D987883BB424160807210EB /* Day01_2026.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day01_2026.txt; sourceTree = "<group>"; };
+		3D0425732CFEFB0300984AA0 /* Day03_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day03_2024.swift; sourceTree = "<group>"; };
+		3D0425752CFEFB3400984AA0 /* Day03_2024.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day03_2024.txt; sourceTree = "<group>"; };
+		3D176AFF2CF9AEA900A35F8C /* Day01_2024.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day01_2024.txt; sourceTree = "<group>"; };
+		3D176B002CF9AEA900A35F8C /* Day01_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day01_2024.swift; sourceTree = "<group>"; };
+		3D176B032CFD884000A35F8C /* Day02_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day02_2024.swift; sourceTree = "<group>"; };
+		3D176B052CFD888700A35F8C /* Day02_2024.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day02_2024.txt; sourceTree = "<group>"; };
+		3D1C339F2D109ADA0001DE8D /* Day06_2024.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day06_2024.txt; sourceTree = "<group>"; };
+		3D1C33A02D109ADA0001DE8D /* Day06_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day06_2024.swift; sourceTree = "<group>"; };
+		3D538DB72D00D6AD00BD78A9 /* Day04_2024.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day04_2024.txt; sourceTree = "<group>"; };
+		3D538DB82D00D6AD00BD78A9 /* Day04_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day04_2024.swift; sourceTree = "<group>"; };
+		3D55B0BF2D0B1DDA00471DF7 /* Day05_2024.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day05_2024.txt; sourceTree = "<group>"; };
+		3D55B0C02D0B1DDA00471DF7 /* Day05_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day05_2024.swift; sourceTree = "<group>"; };
 		3D7A62392B357CA10057ED43 /* Day01_2023.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day01_2023.swift; sourceTree = "<group>"; };
 		3D7A623B2B357CC10057ED43 /* Day01_2023.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day01_2023.txt; sourceTree = "<group>"; };
-		3D863ADE2D1C78A000FDA096 /* Day07.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day07.txt; sourceTree = "<group>"; };
-		3D863ADF2D1C78A000FDA096 /* Day07.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day07.swift; sourceTree = "<group>"; };
+		3D863ADE2D1C78A000FDA096 /* Day07_2024.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day07_2024.txt; sourceTree = "<group>"; };
+		3D863ADF2D1C78A000FDA096 /* Day07_2024.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day07_2024.swift; sourceTree = "<group>"; };
 		B7EC6927293939E8007B9EEE /* AdventSolutions */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = AdventSolutions; sourceTree = BUILT_PRODUCTS_DIR; };
 		B7EC692A293939E8007B9EEE /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		B7EC693429393B45007B9EEE /* Day01_2022.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day01_2022.swift; sourceTree = "<group>"; };
@@ -92,20 +97,20 @@
 		3D176AFE2CF9AE9E00A35F8C /* 2024 */ = {
 			isa = PBXGroup;
 			children = (
-				3D863ADE2D1C78A000FDA096 /* Day07.txt */,
-				3D863ADF2D1C78A000FDA096 /* Day07.swift */,
-				3D1C339F2D109ADA0001DE8D /* Day06.txt */,
-				3D1C33A02D109ADA0001DE8D /* Day06.swift */,
-				3D55B0BF2D0B1DDA00471DF7 /* Day05.txt */,
-				3D55B0C02D0B1DDA00471DF7 /* Day05.swift */,
-				3D538DB72D00D6AD00BD78A9 /* Day04.txt */,
-				3D538DB82D00D6AD00BD78A9 /* Day04.swift */,
-				3D0425752CFEFB3400984AA0 /* Day03.txt */,
-				3D0425732CFEFB0300984AA0 /* Day03.swift */,
-				3D176B052CFD888700A35F8C /* Day02.txt */,
-				3D176B032CFD884000A35F8C /* Day02.swift */,
-				3D176AFF2CF9AEA900A35F8C /* Day01.txt */,
-				3D176B002CF9AEA900A35F8C /* Day01.swift */,
+				3D863ADE2D1C78A000FDA096 /* Day07_2024.txt */,
+				3D863ADF2D1C78A000FDA096 /* Day07_2024.swift */,
+				3D1C339F2D109ADA0001DE8D /* Day06_2024.txt */,
+				3D1C33A02D109ADA0001DE8D /* Day06_2024.swift */,
+				3D55B0BF2D0B1DDA00471DF7 /* Day05_2024.txt */,
+				3D55B0C02D0B1DDA00471DF7 /* Day05_2024.swift */,
+				3D538DB72D00D6AD00BD78A9 /* Day04_2024.txt */,
+				3D538DB82D00D6AD00BD78A9 /* Day04_2024.swift */,
+				3D0425752CFEFB3400984AA0 /* Day03_2024.txt */,
+				3D0425732CFEFB0300984AA0 /* Day03_2024.swift */,
+				3D176B052CFD888700A35F8C /* Day02_2024.txt */,
+				3D176B032CFD884000A35F8C /* Day02_2024.swift */,
+				3D176AFF2CF9AEA900A35F8C /* Day01_2024.txt */,
+				3D176B002CF9AEA900A35F8C /* Day01_2024.swift */,
 			);
 			path = 2024;
 			sourceTree = "<group>";
@@ -122,6 +127,8 @@
 		8B954005D3284CA3B5282C28 /* 2026 */ = {
 			isa = PBXGroup;
 			children = (
+				9D987883BB424160807210EB /* Day01_2026.txt */,
+				1C957FC8A22B45A3B971684A /* Day01_2026.swift */,
 			);
 			path = 2026;
 			sourceTree = "<group>";
@@ -232,18 +239,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3D0425742CFEFB0300984AA0 /* Day03.swift in Sources */,
-				3D1C33A12D109ADA0001DE8D /* Day06.swift in Sources */,
+				070683FCA2884A87A27CFED4 /* Day01_2026.swift in Sources */,
+				3D0425742CFEFB0300984AA0 /* Day03_2024.swift in Sources */,
+				3D1C33A12D109ADA0001DE8D /* Day06_2024.swift in Sources */,
 				B7EC693929393DAF007B9EEE /* Input.swift in Sources */,
-				3D176B042CFD884000A35F8C /* Day02.swift in Sources */,
-				3D538DB92D00D6AD00BD78A9 /* Day04.swift in Sources */,
+				3D176B042CFD884000A35F8C /* Day02_2024.swift in Sources */,
+				3D538DB92D00D6AD00BD78A9 /* Day04_2024.swift in Sources */,
 				B7EC693E29393F97007B9EEE /* Measure.swift in Sources */,
-				3D176B012CF9AEA900A35F8C /* Day01.swift in Sources */,
+				3D176B012CF9AEA900A35F8C /* Day01_2024.swift in Sources */,
 				B7EC692B293939E8007B9EEE /* main.swift in Sources */,
-				3D55B0C12D0B1DDA00471DF7 /* Day05.swift in Sources */,
+				3D55B0C12D0B1DDA00471DF7 /* Day05_2024.swift in Sources */,
 				B7EC693C29393F61007B9EEE /* Day.swift in Sources */,
 				B7EC693529393B45007B9EEE /* Day01_2022.swift in Sources */,
-				3D863AE02D1C78A000FDA096 /* Day07.swift in Sources */,
+				3D863AE02D1C78A000FDA096 /* Day07_2024.swift in Sources */,
 				3D7A623A2B357CA10057ED43 /* Day01_2023.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

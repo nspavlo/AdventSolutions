@@ -1,5 +1,5 @@
 //
-//  Day03.swift
+//  Day03_2024.swift
 //  AdventSolutions
 //
 //  Created by Jans Pavlovs on 22/12/2023.
@@ -7,9 +7,9 @@
 
 import Foundation
 
-struct Day03: Day {
+struct Day03_2024: Day {
     let dayNumber = 3
-    let entries = Input.entriesFromTextFile(named: "Day03")
+    let entries = Input.entriesFromTextFile(named: "Day03_2024")
 
     func part1() -> Int {
         let pattern = #"mul\((\d+),(\d+)\)"#

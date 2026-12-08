@@ -1,5 +1,5 @@
 //
-//  Day05.swift
+//  Day05_2024.swift
 //  AdventSolutions
 //
 //  Created by Jans Pavlovs on 22/12/2023.
@@ -7,9 +7,9 @@
 
 import Foundation
 
-struct Day05: Day {
+struct Day05_2024: Day {
     let dayNumber = 5
-    let entries = Input.entriesFromTextFile(named: "Day05")
+    let entries = Input.entriesFromTextFile(named: "Day05_2024")
 
     func part1() -> Int {
         var rules = [[Int]]()

@@ -1,5 +1,5 @@
 //
-//  Day07.swift
+//  Day07_2024.swift
 //  AdventSolutions
 //
 //  Created by Jans Pavlovs on 22/12/2023.
@@ -7,9 +7,9 @@
 
 import Foundation
 
-struct Day07: Day {
+struct Day07_2024: Day {
     let dayNumber = 7
-    let entries = Input.entriesFromTextFile(named: "Day07")
+    let entries = Input.entriesFromTextFile(named: "Day07_2024")
 
     func part1() -> Int {
         let operators: [String] = ["+", "*"]

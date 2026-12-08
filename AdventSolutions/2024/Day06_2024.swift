@@ -1,5 +1,5 @@
 //
-//  Day06.swift
+//  Day06_2024.swift
 //  AdventSolutions
 //
 //  Created by Jans Pavlovs on 22/12/2023.
@@ -7,9 +7,9 @@
 
 import Foundation
 
-struct Day06: Day {
+struct Day06_2024: Day {
     let dayNumber = 6
-    let entries = Input.entriesFromTextFile(named: "Day06")
+    let entries = Input.entriesFromTextFile(named: "Day06_2024")
 
     func part1() -> Int {
         var matrix = entries.map { Array($0) }
