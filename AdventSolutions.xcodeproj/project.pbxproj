@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		63BDD66CDB11463081BFEA00 /* Day03_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 437DB75C56ED420791DC2F93 /* Day03_2026.swift */; };
+		6C28E34928064E5A85BB2F7B /* Day03_2026.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = 397825B199774C8AA822FF69 /* Day03_2026.txt */; };
 		6C3692442CE940D2968F2254 /* Day02_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2133DD950C340C391FEDA7A /* Day02_2026.swift */; };
 		7737B7FBCD684D4F95F4C1B5 /* Day02_2026.txt in CopyFiles */ = {isa = PBXBuildFile; fileRef = CC7C6FBEDC154F3CB08A0EC4 /* Day02_2026.txt */; };
 		070683FCA2884A87A27CFED4 /* Day01_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C957FC8A22B45A3B971684A /* Day01_2026.swift */; };
@@ -44,6 +46,7 @@
 			files = (
 				11167C565B0C4F25895E211D /* Day01_2026.txt in CopyFiles */,
 				7737B7FBCD684D4F95F4C1B5 /* Day02_2026.txt in CopyFiles */,
+				6C28E34928064E5A85BB2F7B /* Day03_2026.txt in CopyFiles */,
 				3D176B022CF9AF2400A35F8C /* Day01_2024.txt in CopyFiles */,
 				3D7A623C2B357F230057ED43 /* Day01_2023.txt in CopyFiles */,
 				3D863AE12D1C78A000FDA096 /* Day07_2024.txt in CopyFiles */,
@@ -59,6 +62,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		437DB75C56ED420791DC2F93 /* Day03_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day03_2026.swift; sourceTree = "<group>"; };
+		397825B199774C8AA822FF69 /* Day03_2026.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day03_2026.txt; sourceTree = "<group>"; };
 		A2133DD950C340C391FEDA7A /* Day02_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day02_2026.swift; sourceTree = "<group>"; };
 		CC7C6FBEDC154F3CB08A0EC4 /* Day02_2026.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Day02_2026.txt; sourceTree = "<group>"; };
 		1C957FC8A22B45A3B971684A /* Day01_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Day01_2026.swift; sourceTree = "<group>"; };
@@ -132,6 +137,8 @@
 		8B954005D3284CA3B5282C28 /* 2026 */ = {
 			isa = PBXGroup;
 			children = (
+				397825B199774C8AA822FF69 /* Day03_2026.txt */,
+				437DB75C56ED420791DC2F93 /* Day03_2026.swift */,
 				CC7C6FBEDC154F3CB08A0EC4 /* Day02_2026.txt */,
 				A2133DD950C340C391FEDA7A /* Day02_2026.swift */,
 				9D987883BB424160807210EB /* Day01_2026.txt */,
@@ -248,6 +255,7 @@
 			files = (
 				070683FCA2884A87A27CFED4 /* Day01_2026.swift in Sources */,
 				6C3692442CE940D2968F2254 /* Day02_2026.swift in Sources */,
+				63BDD66CDB11463081BFEA00 /* Day03_2026.swift in Sources */,
 				3D0425742CFEFB0300984AA0 /* Day03_2024.swift in Sources */,
 				3D1C33A12D109ADA0001DE8D /* Day06_2024.swift in Sources */,
 				B7EC693929393DAF007B9EEE /* Input.swift in Sources */,
